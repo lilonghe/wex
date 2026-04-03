@@ -1,6 +1,6 @@
 {
   "name": "@lilonghe/wex",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A global dashboard for AI CLI tools, MCP servers, skills, usage, and recent chats",
   "keywords": [
     "ai",
@@ -24,7 +24,7 @@
     "url": "https://github.com/lilonghe/wex/issues"
   },
   "bin": {
-    "wex": "./bin/wex.js"
+    "wex": "bin/wex.js"
   },
   "scripts": {
     "test": "node --test",
