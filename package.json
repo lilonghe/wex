@@ -1,0 +1,39 @@
+{
+  "name": "@lilonghe/wex",
+  "version": "0.1.0",
+  "description": "A global dashboard for AI CLI tools, MCP servers, skills, usage, and recent chats",
+  "keywords": [
+    "ai",
+    "cli",
+    "codex",
+    "claude",
+    "mcp",
+    "skills",
+    "dashboard",
+    "usage",
+    "npx"
+  ],
+  "author": "Longhe Li",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lilonghe/wex.git"
+  },
+  "homepage": "https://github.com/lilonghe/wex#readme",
+  "bugs": {
+    "url": "https://github.com/lilonghe/wex/issues"
+  },
+  "bin": {
+    "wex": "./bin/wex.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "web": "node ./bin/wex.js --web"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
